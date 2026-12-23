@@ -1,0 +1,1 @@
+Test male 290464 {1: np.float64(0.122), 3: np.float64(0.107), 5: np.float64(0.094), 7: np.float64(0.09), 9: np.float64(0.079), 13: np.float64(0.075), 19: np.float64(0.061)}

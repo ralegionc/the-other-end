@@ -1,0 +1,5 @@
+['Test r1', 'First-class new'] 0.8 0.0
+k                  bd    cw  runs  same bowler cw  same bowler runs
+group                                                              
+First-class new -0.93 -0.91 -0.95           -1.30             -0.62
+Test r1         -0.60 -1.65 -0.73           -1.66             -0.42

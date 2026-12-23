@@ -1,0 +1,1 @@
+ODI female 53512 {1: np.float64(0.224), 3: np.float64(0.198), 5: np.float64(0.184), 7: np.float64(0.164), 9: np.float64(0.16), 13: np.float64(0.141), 19: np.float64(0.12)}

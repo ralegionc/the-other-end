@@ -1,0 +1,6 @@
+['T20 r1', 'T20 new', 'First-class new'] 1.6 0.0
+k                  bd    cw  runs  same bowler cw  same bowler runs  value runs  value val  value wcost
+group                                                                                                  
+First-class new -1.06 -2.42 -0.93           -2.82             -0.48         NaN        NaN          NaN
+T20 new          1.80 -1.85  1.49           -2.06              1.94        8.47      11.10         2.78
+T20 r1           2.12 -1.12  1.75           -1.67              2.35       13.00      15.18         2.19

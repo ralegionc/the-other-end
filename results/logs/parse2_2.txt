@@ -1,0 +1,11 @@
+                n           a           b
+fmt  gender                              
+ODI  male     887  2014-07-26  2026-09-20
+T20  female   847  2015-12-18  2026-12-05
+     male    2267  2012-02-11  2026-12-20
+Test male    2065  2012-10-27  2026-12-15                balls      w
+fmt  gender                
+ODI  male     468287  12277
+T20  female   193712   9109
+     male     524003  26261
+Test male    3567573  61788

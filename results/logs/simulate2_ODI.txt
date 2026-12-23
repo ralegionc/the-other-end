@@ -1,0 +1,14 @@
+ODI
+y                       bd    cw  runs
+case                                  
+null, both           -2.94 -4.55 -2.85
+null, drifting pitch  0.39  1.15  0.58
+null, moods          -2.33 -3.81 -2.61
+planted 5%, moods    -2.58  0.42 -2.71
+                       acf1   acf3
+case                              
+null, both            0.235  0.176
+null, drifting pitch  0.190  0.179
+null, moods           0.170  0.111
+planted 5%, moods     0.175  0.115
+se of mean {'bd': 0.3, 'cw': 0.68, 'runs': 0.17}

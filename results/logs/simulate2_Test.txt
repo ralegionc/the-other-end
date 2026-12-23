@@ -1,0 +1,14 @@
+Test
+y                       bd    cw  runs
+case                                  
+null, both           -3.89 -3.32 -4.05
+null, drifting pitch  0.71  1.44  0.41
+null, moods          -4.00 -2.19 -3.84
+planted 5%, moods    -3.77  0.92 -3.84
+                       acf1   acf3
+case                              
+null, both            0.219  0.169
+null, drifting pitch  0.176  0.169
+null, moods           0.151  0.101
+planted 5%, moods     0.155  0.105
+se of mean {'bd': 0.34, 'cw': 0.68, 'runs': 0.21}

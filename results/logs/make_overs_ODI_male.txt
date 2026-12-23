@@ -1,0 +1,1 @@
+ODI male 230212 {1: np.float64(0.185), 3: np.float64(0.155), 5: np.float64(0.142), 7: np.float64(0.126), 9: np.float64(0.117), 13: np.float64(0.101), 19: np.float64(0.084)}

@@ -1,0 +1,14 @@
+T20
+y                       bd    cw  runs
+case                                  
+null, both            0.26 -3.47 -0.06
+null, drifting pitch  2.16  1.40  1.99
+null, moods           0.41 -3.90  0.11
+planted 5%, moods    -0.02  0.87 -0.25
+                       acf1   acf3
+case                              
+null, both            0.222  0.160
+null, drifting pitch  0.191  0.156
+null, moods           0.161  0.096
+planted 5%, moods     0.173  0.100
+se of mean {'bd': 0.22, 'cw': 0.42, 'runs': 0.12}

@@ -1,0 +1,1 @@
+T20 male 295609 {1: np.float64(0.185), 3: np.float64(0.142), 5: np.float64(0.141), 7: np.float64(0.118), 9: np.float64(0.101), 13: np.float64(0.084), 19: np.float64(0.053)}

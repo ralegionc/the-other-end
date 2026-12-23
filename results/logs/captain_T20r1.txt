@@ -1,0 +1,12 @@
+T20 r1 91560 same bowler share 0.327
+  captain: keeps same bowler (points)                   +0.81 [+0.25, +1.36]
+  captain: next bowler wicket rating (log pts)          +0.06 [-0.08, +0.20]
+  captain: next bowler dot rating (log pts)             +0.02 [-0.07, +0.12]
+  cw: every next bowler has own baseline                +3.57 [+1.65, +5.49]
+  runs: every next bowler has own baseline              +2.83 [+2.18, +3.47]
+  cw: bowler changed                                    +4.63 [+2.37, +6.90]
+  cw: bowler kept                                       +2.93 [-0.35, +6.20]
+  cw: changed minus kept                                +1.71 [-2.32, +5.73]
+  runs: bowler changed                                  +3.62 [+2.89, +4.35]
+  runs: bowler kept                                     +3.74 [+2.72, +4.76]
+  runs: changed minus kept                              -0.12 [-1.39, +1.15]

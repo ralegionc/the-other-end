@@ -1,0 +1,12 @@
+ODI r1 135172 same bowler share 0.685
+  captain: keeps same bowler (points)                   +0.39 [-0.04, +0.81]
+  captain: next bowler wicket rating (log pts)          -0.13 [-0.22, -0.04]
+  captain: next bowler dot rating (log pts)             +0.00 [-0.04, +0.04]
+  cw: every next bowler has own baseline                +1.59 [-0.45, +3.63]
+  runs: every next bowler has own baseline              +1.12 [+0.59, +1.65]
+  cw: bowler changed                                    +1.60 [-2.38, +5.58]
+  cw: bowler kept                                       +1.57 [-0.90, +4.04]
+  cw: changed minus kept                                +0.03 [-4.72, +4.78]
+  runs: bowler changed                                  +0.97 [+0.00, +1.94]
+  runs: bowler kept                                     +1.40 [+0.76, +2.04]
+  runs: changed minus kept                              -0.43 [-1.61, +0.75]

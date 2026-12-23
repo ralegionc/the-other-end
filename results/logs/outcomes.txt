@@ -1,0 +1,2 @@
+17237 matches {1.0: 8800, 0.0: 8143, 0.5: 179, nan: 115} {nan: 16057, 'D/L': 821, None: 349, 'VJD': 7, 'Awarded': 2, 'Lost fewer wickets': 1}
+{'match_id': 0, 'chase_won': 115, 'method': 16406, 't_runs': 907, 't_overs': 907, 'overs': 0, 'date': 0}

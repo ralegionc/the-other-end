@@ -1,0 +1,8 @@
+T20 r1           pitch 0.39 drift 0.092 mood 0.15 rmse 0.0090
+ODI r1           pitch 0.19 drift 0.088 mood 0.19 rmse 0.0025
+Test r1          pitch 0.16 drift 0.052 mood 0.19 rmse 0.0020
+T20 new          pitch 0.30 drift 0.060 mood 0.21 rmse 0.0068
+T20 women new    pitch 0.00 drift 0.100 mood 0.12 rmse 0.0164
+One-day new      pitch 0.11 drift 0.076 mood 0.15 rmse 0.0019
+ODI women        pitch 0.39 drift 0.092 mood 0.18 rmse 0.0027
+First-class new  pitch 0.00 drift 0.056 mood 0.22 rmse 0.0053

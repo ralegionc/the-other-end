@@ -1,0 +1,129 @@
+T20 r1 n 91560 same-bowler n 29979
+  cw                                            +4.75% [+2.69, +6.80]  bias removed -0.65
+  runs                                          +2.27% [+1.63, +2.90]  bias removed +1.41
+  bd                                            +2.78% [+1.66, +3.91]  bias removed +1.52
+  caught                                        +4.20% [+1.99, +6.40]
+  bowledlbw                                     +4.48% [+0.46, +8.51]
+  caught-bowled                                 -0.29% [-5.02, +4.45]
+  same bowler cw                                +0.22% [-3.68, +4.12]  bias removed -0.80
+  same bowler runs                              +1.69% [+0.41, +2.98]  bias removed +1.80
+  value val                                     +0.04 runs [-0.07, +0.14]  bias removed +0.11
+  value runs                                    +0.10 runs [+0.02, +0.17]  bias removed +0.10
+  value wcost                                   -0.06 runs [-0.12, -0.01]  bias removed +0.02
+ODI r1 n 135172 same-bowler n 92600
+  cw                                            +2.16% [-0.24, +4.57]  bias removed -0.58
+  runs                                          +1.69% [+1.11, +2.27]  bias removed -0.41
+  bd                                            +2.38% [+1.17, +3.60]  bias removed -0.42
+  caught                                        +2.10% [-0.48, +4.69]
+  bowledlbw                                     +1.13% [-2.91, +5.18]
+  caught-bowled                                 +0.97% [-3.97, +5.91]
+  same bowler cw                                +2.18% [-0.58, +4.94]  bias removed -0.84
+  same bowler runs                              +1.56% [+0.84, +2.28]  bias removed -0.07
+  late cw                                       +8.30% [+2.57, +14.04]  bias removed +0.94
+  value val                                     +0.02 runs [-0.07, +0.12]  bias removed -0.01
+  value runs                                    +0.07 runs [+0.02, +0.11]  bias removed -0.02
+  value wcost                                   -0.04 runs [-0.12, +0.03]  bias removed +0.02
+Test r1 n 215205 same-bowler n 168936
+  cw                                            +0.32% [-1.97, +2.61]  bias removed -1.65
+  runs                                          +0.01% [-0.66, +0.68]  bias removed -0.73
+  bd                                            -0.43% [-1.58, +0.71]  bias removed -0.60
+  caught                                        -0.10% [-2.84, +2.64]
+  bowledlbw                                     -2.93% [-6.75, +0.88]
+  caught-bowled                                 +2.83% [-1.87, +7.53]
+  same bowler cw                                -0.66% [-3.31, +1.98]  bias removed -1.66
+  same bowler runs                              -0.19% [-1.00, +0.63]  bias removed -0.42
+T20 new n 26647 same-bowler n 8428
+  cw                                            +4.55% [+1.07, +8.03]  bias removed -1.55
+  runs                                          +1.81% [+0.69, +2.93]  bias removed +1.43
+  bd                                            +2.44% [+0.44, +4.45]  bias removed +1.68
+  caught                                        +3.62% [-0.46, +7.71]
+  bowledlbw                                     +0.22% [-7.43, +7.88]
+  caught-bowled                                 +3.40% [-5.57, +12.37]
+  same bowler cw                                +2.24% [-5.10, +9.58]  bias removed -1.19
+  same bowler runs                              +1.76% [-0.64, +4.15]  bias removed +1.93
+  value val                                     +0.17 runs [-0.01, +0.35]  bias removed +0.10
+  value runs                                    +0.18 runs [+0.04, +0.31]  bias removed +0.08
+  value wcost                                   -0.02 runs [-0.10, +0.07]  bias removed +0.02
+T20 women new n 10494 same-bowler n 2345
+  cw                                            +1.63% [-3.81, +7.08]  bias removed +0.16
+  runs                                          +2.06% [+0.53, +3.59]  bias removed +1.83
+  bd                                            +2.33% [-0.62, +5.28]  bias removed +2.18
+  caught                                        +2.81% [-4.02, +9.64]
+  bowledlbw                                     -0.04% [-10.94, +10.86]
+  caught-bowled                                 +2.85% [-10.19, +15.89]
+  same bowler cw                                -0.92% [-15.29, +13.44]  bias removed +0.19
+  same bowler runs                              +3.28% [-0.53, +7.08]  bias removed +2.37
+  value val                                     +0.03 runs [-0.19, +0.24]  bias removed +0.11
+  value runs                                    +0.02 runs [-0.15, +0.19]  bias removed +0.12
+  value wcost                                   +0.01 runs [-0.09, +0.11]  bias removed -0.00
+One-day new n 44749 same-bowler n 31532
+  cw                                            +6.74% [+3.19, +10.29]  bias removed -0.97
+  runs                                          +1.78% [+0.91, +2.66]  bias removed -0.10
+  bd                                            +2.85% [+1.05, +4.65]  bias removed +0.01
+  caught                                        +7.36% [+3.08, +11.63]
+  bowledlbw                                     +2.60% [-4.39, +9.59]
+  caught-bowled                                 +4.75% [-3.73, +13.24]
+  same bowler cw                                +5.06% [+0.71, +9.42]  bias removed -1.36
+  same bowler runs                              +1.53% [+0.43, +2.62]  bias removed +0.24
+  late cw                                      +13.57% [+4.89, +22.25]  bias removed -0.01
+  value val                                     -0.14 runs [-0.28, -0.00]  bias removed +0.02
+  value runs                                    +0.07 runs [+0.00, +0.14]  bias removed -0.01
+  value wcost                                   -0.23 runs [-0.34, -0.11]  bias removed +0.03
+ODI women n 31471 same-bowler n 21124
+  cw                                            +3.10% [-1.42, +7.62]  bias removed -0.53
+  runs                                          +1.36% [+0.18, +2.55]  bias removed -0.29
+  bd                                            +2.09% [-0.40, +4.57]  bias removed -0.17
+  caught                                        +5.49% [-0.27, +11.26]
+  bowledlbw                                     -3.57% [-11.47, +4.33]
+  caught-bowled                                 +9.06% [-0.92, +19.04]
+  same bowler cw                                +1.14% [-4.37, +6.64]  bias removed -0.70
+  same bowler runs                              +0.62% [-0.90, +2.13]  bias removed +0.02
+  late cw                                       +5.76% [-5.20, +16.73]  bias removed +1.63
+  value val                                     -0.02 runs [-0.18, +0.13]  bias removed +0.03
+  value runs                                    +0.02 runs [-0.06, +0.10]  bias removed -0.02
+  value wcost                                   -0.04 runs [-0.17, +0.08]  bias removed +0.04
+First-class new n 429165 same-bowler n 338299
+  cw                                            -1.02% [-2.53, +0.49]  bias removed -0.91
+  runs                                          +0.56% [+0.01, +1.11]  bias removed -0.95
+  bd                                            +0.56% [-0.36, +1.48]  bias removed -0.93
+  caught                                        -2.23% [-4.03, -0.43]
+  bowledlbw                                     -1.56% [-4.02, +0.90]
+  caught-bowled                                 -0.67% [-3.76, +2.42]
+  same bowler cw                                -0.83% [-2.51, +0.86]  bias removed -1.30
+  same bowler runs                              +0.30% [-0.26, +0.86]  bias removed -0.62
+VERDICTS
+  R1 new T20 wickets                            +4.55% [+1.07, +8.03]  bias removed -1.55
+  R2 new T20 runs                               +1.81% [+0.69, +2.93]  bias removed +1.43
+  R3 late one-day                              +10.56% [+3.76, +17.37]
+  R4 first-class wickets                        -1.02% [-2.53, +0.49]  bias removed -0.91
+  R5a boundaries all T20                        +2.70% [+1.72, +3.68]
+  R5b caught minus bowled/lbw                   +0.52% [-3.67, +4.70]
+  R6 value to batting, all T20 (runs)           +0.07 runs [-0.02, +0.16]
+  H1 recal T20 wickets                          +4.75% [+2.69, +6.80]  bias removed -0.65
+  H2 recal ODI                                  +2.16% [-0.24, +4.57]  bias removed -0.58
+  H3 recal Test                                 +0.32% [-1.97, +2.61]  bias removed -1.65
+  H5 recal T20 runs                             +2.27% [+1.63, +2.90]  bias removed +1.41
+  all T20 wickets                               +4.70% [+2.93, +6.46]
+  all T20 runs                                  +2.16% [+1.60, +2.71]
+  all one-day men wickets                       +3.60% [+1.61, +5.59]
+  all red-ball wickets                          -0.61% [-1.88, +0.65]
+  C3 all T20 same bowler wickets                +0.66% [-2.78, +4.11]
+  C3 all T20 same bowler runs                   +1.71% [+0.58, +2.84]
+  value: runs part                              +0.12 runs [+0.05, +0.18]
+  value: wicket part                            -0.05 runs [-0.10, -0.00]
+  Holm R2 new T20 runs 0.00151 0.00454
+  Holm R1 new T20 wickets 0.01036 0.02073
+  Holm R6 value to batting, all T20 (runs) 0.12413 0.12413
+  coupling 0.0 all T20 wickets
+                                                +3.64% [+1.60, +5.68]
+  first-class                                   -1.69% [-3.78, +0.39]  bias removed -0.23
+  value                                         +0.09 runs [-0.01, +0.18]
+  coupling 0.8 all T20 wickets
+                                                +4.70% [+2.93, +6.46]
+  first-class                                   -1.02% [-2.53, +0.49]  bias removed -0.91
+  value                                         +0.07 runs [-0.02, +0.16]
+  coupling 1.6 all T20 wickets
+                                                +5.10% [+3.13, +7.07]
+  first-class                                   +0.49% [-1.44, +2.43]  bias removed -2.42
+  value                                         +0.04 runs [-0.06, +0.14]
+  runs saved by quiet over per SD 2.8399737662845026 2.821786276568195 wicket cost 8.220531673827193 6.922371005585837 base 0.31763870685889034 8.715967671472258

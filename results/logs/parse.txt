@@ -1,0 +1,21 @@
+                n       first        last
+fmt  gender                              
+ODI  female   629  2007-01-22  2026-12-21
+     male    2660  2002-06-27  2026-12-21
+T20  female  2257  2009-06-18  2026-12-15
+     male    7982  2005-02-17  2026-12-21
+Test female    25  2003-02-22  2026-12-09
+     male     909  2001-12-19  2026-12-17
+               balls     runs  credited      wk
+fmt  gender                                    
+ODI  female   329293   248901      8244    9046
+     male    1411020  1193383     35844   38631
+T20  female   513073   469786     23384   27303
+     male    1829629  2354542     92814  100204
+Test female    49074    22714       742     775
+     male    1750491   953129     28432   29201
+bpo
+6    14462
+Name: count, dtype: int64
+overs 958422 with 2+ bowlers 703
+consecutive overs by same bowler 0 of 928120

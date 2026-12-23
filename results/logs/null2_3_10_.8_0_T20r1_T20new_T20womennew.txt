@@ -1,0 +1,6 @@
+['T20 r1', 'T20 new', 'T20 women new'] 0.8 0.0
+k                bd    cw  runs  same bowler cw  same bowler runs  value runs  value val  value wcost
+group                                                                                                
+T20 new        1.68 -1.55  1.43           -1.19              1.93        7.93       9.84         2.00
+T20 r1         1.52 -0.65  1.41           -0.80              1.80        9.69      11.17         1.55
+T20 women new  2.18  0.16  1.83            0.19              2.37       11.75      11.36        -0.26

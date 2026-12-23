@@ -1,0 +1,1 @@
+T20 female 80455 {1: np.float64(0.293), 3: np.float64(0.261), 5: np.float64(0.255), 7: np.float64(0.221), 9: np.float64(0.203), 13: np.float64(0.185), 19: np.float64(0.155)}

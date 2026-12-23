@@ -1,0 +1,46 @@
+{
+ "captain: keeps same bowler (points)": [
+  -6.483960446424098e-05,
+  0.0036740167098373473
+ ],
+ "captain: next bowler wicket rating (log pts)": [
+  -0.00010811645792563019,
+  0.0007974358210065852
+ ],
+ "captain: next bowler dot rating (log pts)": [
+  0.0002972551445359202,
+  0.0003201298718665025
+ ],
+ "cw: every next bowler has own baseline": [
+  0.06134914329750441,
+  0.01752055236229474
+ ],
+ "runs: every next bowler has own baseline": [
+  0.014603696815235738,
+  0.004450583794702413
+ ],
+ "cw: bowler changed": [
+  0.092726682317984,
+  0.03502989198153625
+ ],
+ "cw: bowler kept": [
+  0.04338935200234242,
+  0.021015066296159946
+ ],
+ "cw: changed minus kept": [
+  0.04933733031564161,
+  0.04181791258226268
+ ],
+ "runs: bowler changed": [
+  0.015645629082818267,
+  0.00825263311873695
+ ],
+ "runs: bowler kept": [
+  0.017296721879396636,
+  0.005331756774116083
+ ],
+ "runs: changed minus kept": [
+  -0.0016510927965783413,
+  0.009960277691705842
+ ]
+}

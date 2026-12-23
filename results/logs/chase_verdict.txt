@@ -1,0 +1,42 @@
+T20 chases 9528 overs 53684 live 32401
+  dwp  (bias removed +0.026)                                  +0.079 [-0.039, +0.198] win points
+  dwp no wp control  (bias removed +0.279)                    -0.019 [-0.138, +0.101] win points
+  dwp live  (bias removed +0.072)                             +0.079 [-0.159, +0.316] win points
+  chase cw  (bias removed +0.765)                             +5.471 [+2.870, +8.072] %
+  first cw  (bias removed -0.764)                             +2.329 [-0.011, +4.669] %
+  chase runs  (bias removed +4.130)                           +1.214 [+0.416, +2.011] %
+  first runs  (bias removed +1.265)                           +1.141 [+0.401, +1.881] %
+  own over  (bias removed +0.000)                             -2.206 [-2.248, -2.165] win points
+  own over live  (bias removed +0.000)                        -3.095 [-3.143, -3.047] win points
+  chase minus first cw                                        +3.142 [-0.356, +6.641] %
+  as share of the quiet over's own worth: -3.6% to bowlers [-9.0%, +1.8%]
+ODI chases 2960 overs 73862 live 45431
+  dwp  (bias removed -0.049)                                  +0.090 [+0.031, +0.149] win points
+  dwp no wp control  (bias removed -0.006)                    +0.065 [+0.006, +0.124] win points
+  dwp live  (bias removed -0.116)                             +0.180 [+0.059, +0.300] win points
+  chase cw  (bias removed +0.569)                             +0.932 [-1.990, +3.854] %
+  first cw  (bias removed -0.490)                             +3.524 [+0.803, +6.246] %
+  chase runs  (bias removed +0.445)                           +2.099 [+1.357, +2.842] %
+  first runs  (bias removed -0.497)                           +1.264 [+0.563, +1.966] %
+  own over  (bias removed +0.000)                             -1.100 [-1.127, -1.072] win points
+  own over live  (bias removed +0.000)                        -1.511 [-1.539, -1.483] win points
+  chase minus first cw                                        -2.592 [-6.585, +1.401] %
+  as share of the quiet over's own worth: -8.2% to bowlers [-13.5%, -2.8%]
+  unmatched T20: changed                                      +4.313 [+2.332, +6.294] %
+  unmatched T20: kept                                         +2.771 [-0.119, +5.661] %
+  unmatched T20: changed minus kept                           +1.555 [-1.980, +5.090] %
+  unmatched one-day: changed                                  +3.322 [-0.117, +6.760] %
+  unmatched one-day: kept                                     +2.528 [+0.357, +4.699] %
+  unmatched one-day: changed minus kept                       +0.795 [-3.337, +4.926] %
+  unmatched both: changed                                     +4.066 [+2.349, +5.783] %
+  unmatched both: kept                                        +2.616 [+0.880, +4.352] %
+  unmatched both: changed minus kept                          +1.234 [-1.452, +3.920] %
+  matched T20: changed                                        +1.383 [-1.024, +3.791] %
+  matched T20: kept                                           -0.049 [-2.996, +2.897] %
+  matched T20: changed minus kept                             +1.504 [-2.356, +5.363] %
+  matched one-day: changed                                    +2.557 [-1.260, +6.373] %
+  matched one-day: kept                                       +2.244 [-0.023, +4.511] %
+  matched one-day: changed minus kept                         +0.247 [-4.278, +4.773] %
+  matched both: changed                                       +1.717 [-0.319, +3.753] %
+  matched both: kept                                          +1.391 [-0.405, +3.188] %
+  matched both: changed minus kept                            +0.975 [-1.962, +3.911] %
